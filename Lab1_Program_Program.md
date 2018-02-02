@@ -16,6 +16,13 @@ The objective of this Lab 1 Assignment is to learn python basic and get familiar
 
 ### _**Feature**_
 
+The main feature of python
+
+* Object-oriented
+* GUI Programming
+* Python is Interpreted at runtime
+* Python is Interactive programming language
+
 ### _**Configuration**_
 
 Install Python from https://www.python.org/ . 
