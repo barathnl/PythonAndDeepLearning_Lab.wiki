@@ -76,13 +76,19 @@ c) Reverse all the words in sentence
 
 _**Explaination**_
 
+First user enter the sentence where is split in each and every word in sentence.Then program finds middle of the sentence in two ways, if there are even number of word in sentence then print middle two words or if there are even number of word in sentence then print middle one words. Longest word is printed based on the length of word. Reverse each word in sentence by reading each word from last index and printed in loop
+
 _**Code Snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/2_Sentence_Manipulation_code.JPG)
 
 _**Question 3**_
 
+Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.
+
 _**Explaination**_
+
+Three for loop is us\sed to loop around user entered numbers to find three number such that its sum is zero
 
 _**Code Snippet**_
 
@@ -90,7 +96,13 @@ _**Code Snippet**_
 
 _**Question 4**_
 
+Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”.
+
+Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it.
+
 _**Explaination**_
+
+User enter two separate list containing student's name for python class and web development class. Two list are first sorted and then using for loop and if loop, common and uncommon student list is found
 
 _**Code Snippet**_
 
