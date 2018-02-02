@@ -5,3 +5,16 @@
 ### Class Student ID : 34
 
 ***
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output1.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output2.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/2_Sentence_Manipulation_Output.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/3_Sum_to_Zero_Output.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/4_List_Comparsion_Output.JPG)
+
+
+
