@@ -43,7 +43,58 @@ Also install PyCharm from https://www.jetbrains.com/pycharm/ and configure your 
 
 ### _**Explain the implementation including code snippet**_
 
+_**Question 1**_
 
+For any web application login, the user password need to be validated against database rules. For My UMKC web application following are the criteria for valid password:
+
+a) The password length should be in range 6-16 characters
+
+b) Should have atleast one number
+
+c) Should have atleast  one special character in [$@!*]
+
+d) Should have atleast  one lowercase and atleast  one uppercase character
+
+Use loops to write a python program for the above scenario.
+
+_**Explaination**_
+
+User enter the new password. Program checks whether the length of password is in range of 6 to 16. Later it uses regular expression the the password string to check whether it contain atleast one number, one special charater, one lower case letter and one upper case letter, then prints the corresponding password validation result
+
+_**Code Snippet**_
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_code.JPG)
+
+_**Question 2**_
+
+Write a Pythonfunction that accepts a sentence of words from user and display the following:
+
+a) Middle word
+
+b) Longest word in the sentence
+
+c) Reverse all the words in sentence 
+
+_**Explaination**_
+
+_**Code Snippet**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/2_Sentence_Manipulation_code.JPG)
+
+_**Question 3**_
+
+_**Explaination**_
+
+_**Code Snippet**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/3_Sum_to_Zero_code.JPG)
+
+_**Question 4**_
+
+_**Explaination**_
+
+_**Code Snippet**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/4_List_Comparsion_code.JPG)
 
 ### _**Explain about the deployment**_
 
