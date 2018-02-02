@@ -40,6 +40,8 @@ Also install PyCharm from https://www.jetbrains.com/pycharm/ and configure your 
 
 ### _**Explain about the deployment**_
 
+Right click the python program in PyCharm and select Run
+
 ### _**Limitation**_
 
 ### _**Reference**_
