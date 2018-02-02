@@ -14,6 +14,12 @@
 
 The objective of this Lab 1 Assignment is to learn python basic and get familiar with it
 
+### _**Feature**_
+
+### _**Configuration**_
+
+### _**Input/output (screenshots)**_
+
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output1.JPG)
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output2.JPG)
@@ -24,5 +30,10 @@ The objective of this Lab 1 Assignment is to learn python basic and get familiar
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/4_List_Comparsion_Output.JPG)
 
+### _**Explain the implementation including code snippet**_
 
+### _**Explain about the deployment**_
 
+### _**Limitation**_
+
+### _**Reference**_
