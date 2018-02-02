@@ -10,6 +10,10 @@
 
 ***
 
+### _**Objective**_
+
+The objective of this Lab 1 Assignment is to learn python basic and get familiar with it
+
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output1.JPG)
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output2.JPG)
