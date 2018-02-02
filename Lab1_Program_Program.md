@@ -18,6 +18,10 @@ The objective of this Lab 1 Assignment is to learn python basic and get familiar
 
 ### _**Configuration**_
 
+Install Python from https://www.python.org/ . 
+
+Also install PyCharm from https://www.jetbrains.com/pycharm/ and configure your Python interpreter in PyCharm
+
 ### _**Input/output (screenshots)**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Python_Program/Documentation/1_password_validation_Output1.JPG)
