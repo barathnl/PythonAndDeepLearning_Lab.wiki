@@ -112,6 +112,15 @@ _**Code Snippet**_
 
 Right click the python program in PyCharm and select Run
 
-### _**Limitation**_
-
 ### _**Reference**_
+
+https://www.google.com/
+
+https://www.stackoverflow.com/
+
+https://www.tutorialpoint.com/
+
+https://www.google.com/search?q=python+line+into+list&oq=python+line+into+&aqs=chrome.0.0j69i57j0l4.8395j0j7&sourceid=chrome&ie=UTF-8
+
+http://appcrawler.com/wordpress/2010/10/22/quick-way-to-compare-two-python-lists/
+
