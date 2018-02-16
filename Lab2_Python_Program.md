@@ -43,13 +43,28 @@ Also install PyCharm from https://www.jetbrains.com/pycharm/ and configure your 
 
 _**Question 1**_
 
+Get min and max range and loop through dictionary by value and print key
+
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/1_Dictionary_fetch_range_code.JPG)
 
 _**Question 2**_
 
+Print the 4 choice.
+
+choice 1 ,Gets the name to display and loop through the input and print it.
+
+choice 2 ,Gets the number to display and loop through the input and print it.
+
+choice 3 ,To edit the contact, enter the name first , later we can edit either number or email by looping through and editing it
+
+choice 4,exit the program by break
+
+
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/2_Contact_list_code.JPG)
 
 _**Question 3**_
+
+This Library management service have 5 class namely Person(parent class) , student (child class of person class) and librarian (child class of person class) ,Book class and Lend_book(multiple inheritance of student and book)
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/3_Library_mgmt_service_code1.JPG)
 
