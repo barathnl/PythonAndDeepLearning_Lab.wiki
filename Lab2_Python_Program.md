@@ -43,8 +43,18 @@ Also install PyCharm from https://www.jetbrains.com/pycharm/ and configure your 
 
 _**Question 1**_
 
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/1_Dictionary_fetch_range_code.JPG)
+
 _**Question 2**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/2_Contact_list_code.JPG)
 
 _**Question 3**_
 
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/3_Library_mgmt_service_code1.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/3_Library_mgmt_service_code2.JPG)
+
 _**Question 4**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/4_Numpy_frequent_number_code.JPG)
