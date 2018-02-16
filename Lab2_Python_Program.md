@@ -77,6 +77,7 @@ Librarian class which is child class of person also has constructor which make s
 Book class has a constructor which initialize two fields namely book_name, author and book_id.It also have display method to print book_name, author and book_id 
 
 Lend_Book class multiple inheritance of student and book has a super call of constructor available in its parent class.
+
 _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Python_Program/Documentation/3_Library_mgmt_service_code1.JPG)
