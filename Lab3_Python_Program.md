@@ -16,6 +16,10 @@ Objective is assignment focus on to make one familiar with python machine learni
 
 ### _**Input/output (screenshots)**_
 
+Task 1:
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/1_LDA_Output.JPG)
+
 Task 2:
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/2_SVC_Output.JPG)
@@ -38,12 +42,13 @@ Task 4:
 
 ### _**Explain the implementation including code snippet**_
 
-_**Question 1**_
+_**Question 1 Explanation**_
+
+Loaded iris data for classification from sklearn feature. Split the iris data to 20% testing data, 80% training data. Applied LDA using lda.fit and plot the graph using matplolib
 
 _**Code snippet**_
 
-_**Explanation**_
-
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/1_LDA_Code.JPG
 
 _**Question 2 - Explanation**_
 
