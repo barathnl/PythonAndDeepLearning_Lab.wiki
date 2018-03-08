@@ -47,7 +47,12 @@ _**Explanation**_
 
 _**Question 2 - Explanation**_
 
-Loaded wine data for classification from scikit feature. Split the wine data to 20% testing data, 80% training data. Applied SVC with Linear kernel and RBF kernel
+Loaded wine data for classification from scikit feature. Split the wine data to 20% testing data, 80% training data. Applied SVC with Linear kernel and RBF kernel and report the accuracy of both model
+
+Linear model accuracy = 0.77
+
+RBF model accuracy = 0.75
+
 
 _**Code snippet**_
 
