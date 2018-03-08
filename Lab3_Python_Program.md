@@ -40,12 +40,6 @@ Task 4:
 
 _**Question 1**_
 
-Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis*. Some examples are:
-
-a. In the report provide convincible explanations about the difference of logistic regression and Linear Discriminant Analysis.
-
-b. You can also pick dataset of your own.
-
 _**Code snippet**_
 
 _**Explanation**_
@@ -53,49 +47,15 @@ _**Explanation**_
 
 _**Question 2**_
 
-2) Implement Support Vector Machine classification,
-
-1) Choose one of the dataset using the datasets features in the scikit-learn
-
-2) Load the dataset
-
-3) According to your dataset, split the data to 20% testing data, 80% training data(you can also use any other number)
-
-4) Apply SVC with Linear kernel
-
-5) Apply SVC with RBF kernel
-
-6) Report the accuracy of the model on both models separately and report their differences if there is
-
-7) Report your view how can you increase the accuracy and which kernel is the best for your dataset and why
-
 _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/2_SVC_Code.JPG)
 
 _**Explanation**_
 
+Loaded wine data for classification from scikit feature. Split the wine data to 20% testing data, 80% training data. Applied SVC with Linear kernel and RBF kernel
 
 _**Question 3**_
-
-Write a program
-Take an Input file. Use the simple approach below to summarize a text file:
-
-- Read the file
-
-- Using Lemmatization, apply lemmatization on the words
-
-- Apply the bigram on the text
-
-- Calculate the word frequency (bi-gram frequency) of the words (bi-grams)
-
-- Choose top five bi-grams that has been repeated most
-
-- Go through the original text that you had in the file
-
-- Find all the sentences with those most repeated bi-grams
-
-- Extract those sentences and concatenate
 
 _**Code snippet**_
 
@@ -104,6 +64,14 @@ _**Code snippet**_
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_2.JPG)
 
 _**Explanation**_
+
+Reading the text file and break into token of separate individual word where we can apply lemmization, bigram and others. Using Lemmatization from NLTK libray, we apply lemmatization on the each words by looping
+
+Later we apply the bigram on the text content by function called ngram from NLTK with paramr=eter as two to bigram text. Calculated the word frequency from the bi-gram words and store it into new list variable
+
+Then we choose top five bi-grams from above saved list variable by looping
+
+Later we go through the original text that you extracted from file to find all the sentences that matches with most repeated bi-grams and display them
 
 _**Question 4**_
 
