@@ -48,7 +48,7 @@ Loaded iris data for classification from sklearn feature. Split the iris data to
 
 _**Code snippet**_
 
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/1_LDA_Code.JPG
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/1_LDA_Code.JPG)
 
 _**Question 2 - Explanation**_
 
