@@ -45,25 +45,18 @@ _**Code snippet**_
 _**Explanation**_
 
 
-_**Question 2**_
+_**Question 2 - Explanation**_
+
+Loaded wine data for classification from scikit feature. Split the wine data to 20% testing data, 80% training data. Applied SVC with Linear kernel and RBF kernel
 
 _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/2_SVC_Code.JPG)
 
-_**Explanation**_
 
-Loaded wine data for classification from scikit feature. Split the wine data to 20% testing data, 80% training data. Applied SVC with Linear kernel and RBF kernel
 
-_**Question 3**_
 
-_**Code snippet**_
-
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_1.JPG)
-
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_2.JPG)
-
-_**Explanation**_
+_**Question 3 - Explanation**_
 
 Reading the text file and break into token of separate individual word where we can apply lemmization, bigram and others. Using Lemmatization from NLTK libray, we apply lemmatization on the each words by looping
 
@@ -73,14 +66,21 @@ Then we choose top five bi-grams from above saved list variable by looping
 
 Later we go through the original text that you extracted from file to find all the sentences that matches with most repeated bi-grams and display them
 
-_**Question 4**_
 
-Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.
+_**Code snippet**_
 
-For example: compare the accuracy when K=1 and K is a big number like 50, why the accuracy will change
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_1.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_2.JPG)
+
+_**Question 4 - Explanation**_
+
+Using Banking details which contain AccountID,Gender,Age,Annual income and credit score.
+
+Then we use data of annual income ($k) with credit score and find the cluster with size of k=5 (small) and k=20(larger)
+from the output we can see that centroid from 5 cluster is much less accurate than centroid from 20 cluster visually. Also classification is better when K=20 than K=5 because classification is more related, more accurate and closely group when k is larger
 
 _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/4_KNN_Code.JPG)
 
-_**Explanation**_
