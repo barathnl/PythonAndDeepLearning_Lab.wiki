@@ -48,7 +48,7 @@ b. You can also pick dataset of your own.
 
 _**Code snippet**_
 
-_**Explanation **_
+_**Explanation**_
 
 
 _**Question 2**_
@@ -73,7 +73,7 @@ _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/2_SVC_Code.JPG)
 
-_**Explanation **_
+_**Explanation**_
 
 
 _**Question 3**_
@@ -103,7 +103,7 @@ _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/3_NLP_Code_2.JPG)
 
-_**Explanation **_
+_**Explanation**_
 
 _**Question 4**_
 
@@ -115,4 +115,4 @@ _**Code snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Python_Program/Documentaion/4_KNN_Code.JPG)
 
-_**Explanation **_
+_**Explanation**_
