@@ -18,6 +18,10 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Deep_Learning_Program/Documentation/LRpic1.JPG)
 
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Deep_Learning_Program/Documentation/LRpic2.png)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Deep_Learning_Program/Documentation/LRpic3.png)
+
 ### _**Program**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab1_Deep_Learning_Program/Documentation/LRpicCode.JPG)
