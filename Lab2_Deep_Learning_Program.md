@@ -30,4 +30,12 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/Tensorboard2.png)
 
+### _**TensorBoard**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/tensorboard3.PNG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/tensorboard4.PNG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/tensorboard5.PNG)
+
 ### _**Program**_
