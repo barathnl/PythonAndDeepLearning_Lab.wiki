@@ -40,3 +40,13 @@ Objective is assignment focus on to make one familiar with machine learning in T
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/tensorboard5.PNG)
 
 ### _**Program**_
+
+**Code Snippet for CNN**
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/code1.JPG)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/code2.JPG)
+
+**Code snippet for Accuracy and loss**
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/code3.JPG)
