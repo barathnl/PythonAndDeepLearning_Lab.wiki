@@ -18,9 +18,9 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screeenshot1.jpg)
 
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screeenshot2.jpg)
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screenshot3.png)
 
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screeenshot3.png)
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screenshot4.png)
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab2_Deep_Learning_Program/Documentation/screeenshot4.png)
 
