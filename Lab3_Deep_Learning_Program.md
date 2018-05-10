@@ -40,3 +40,4 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/LSTM.png)
 
+**_Comparison of CNN, RNN and LSTM : _**
