@@ -10,4 +10,6 @@
 
 ***
 
-### _**Objective**_
+### _**Code Snippet**_
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/ICP7/Documentation/ICP7code.png)
