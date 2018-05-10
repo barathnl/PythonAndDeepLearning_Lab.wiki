@@ -18,17 +18,21 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 **CNN Code Snippet:**
 
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/CNN.png)
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/CNN_Code.PNG)
 
 **CNN Output:**
 
-![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/CNN_Code.png)
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/CNN.png)
 
 **RNN Code Snippet:**
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/RNN_Code.PNG)
 
 **RNN Output:**
 
 **LSTM Code Snippet:**
+
+https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/LSTM_Code.PNG
 
 **LSTM Output:**
 
