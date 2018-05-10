@@ -30,9 +30,13 @@ Objective is assignment focus on to make one familiar with machine learning in T
 
 **RNN Output:**
 
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/RNN.png)
+
 **LSTM Code Snippet:**
 
-https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/LSTM_Code.PNG
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/LSTM_Code.PNG)
 
 **LSTM Output:**
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/Lab3_Deep_Learning_Program/Documentation/LSTM.png)
 
