@@ -13,3 +13,7 @@
 ### _**Code Snippet**_
 
 ![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/ICP7/Documentation/ICP7code.png)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/ICP7/Documentation/ICP7O.png)
+
+![](https://github.com/barathnl/PythonAndDeepLearning_Lab/blob/master/ICP7/Documentation/ICP7O1.png)
